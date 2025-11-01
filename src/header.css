@@ -1,0 +1,96 @@
+/* Reset and Base */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Header Container */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #bde3e3;
+  padding: 10px 20px;
+  position: relative;
+}
+
+/* Logo */
+.logo h2 {
+  margin: 0;
+  color: #2f4f4f;
+}
+
+/* Nav Links */
+.nav-links ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+.nav-links li {
+  padding: 8px 0;
+}
+
+.link {
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.link:hover {
+  color: #007777;
+}
+
+.active {
+  font-weight: bold;
+  color: #005555;
+  background-color: #9bbbbb;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+/* Mobile Menu Button */
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #bde3e3;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links.open {
+    display: block;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+  }
+}
+
+.college .college-link {
+  text-decoration: none;
+  font-size: 20px;
+  margin: 10px;
+}
